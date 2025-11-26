@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "testmod",
+	"version": "${version}",
+	"name": "Test Mod",
+	"description": "Test mod nomer 1",
+	"authors": [
+		"Sami"
+	],
+	"contact": {
+		"homepage": "https://douft.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/testmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.douft.testmod.TestMod"
+		],
+		"fabric-datagen": [
+			"net.douft.testmod.TestModDataGenerator"
+		],
+      "client": [
+        "net.douft.testmod.TestModClient"
+      ]
+	},
+	"mixins": [
+		"testmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

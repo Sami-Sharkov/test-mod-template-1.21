@@ -1,5 +1,8 @@
 package net.douft.testmod;
 
+import net.douft.testmod.block.ModBlocks;
+import net.douft.testmod.item.ModItemGroups;
+import net.douft.testmod.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -12,5 +15,9 @@ public class TestMod implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
+        ModItemGroups.registerItemGroups();
+
+        ModItems.registerModItems();
+        ModBlocks.registerModBlocks();
 	}
 }

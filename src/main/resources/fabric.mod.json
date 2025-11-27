@@ -9,7 +9,7 @@
 	],
 	"contact": {
 		"homepage": "https://douft.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Sami-Sharkov/test-mod-template-1.21"
 	},
 	"license": "MIT",
 	"icon": "assets/testmod/icon.png",

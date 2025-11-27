@@ -1,5 +1,5 @@
 {
-  "replace": "false",
+  "replace": false,
   "values": [
     "testmod:pink_garnet_ore",
     "testmod:pink_garnet_deepslate_ore"

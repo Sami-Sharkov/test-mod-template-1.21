@@ -8,5 +8,8 @@
   "block.testmod.pink_garnet_deepslate_ore": "Pink Garnet Deepslate Ore",
   "block.testmod.pink_garnet_ore": "Pink Garnet Ore",
 
-  "itemgroup:testmod.mod_items": "Mod Items"
+  "itemgroup:testmod.mod_items": "Mod Items",
+
+  "item.testmod.chisel": "Chisel",
+  "item.testmod.chickenifier": "Chickenifier"
 }

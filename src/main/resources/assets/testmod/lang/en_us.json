@@ -11,5 +11,9 @@
   "itemgroup:testmod.mod_items": "Mod Items",
 
   "item.testmod.chisel": "Chisel",
-  "item.testmod.chickenifier": "Chickenifier"
+  "item.testmod.chickenifier": "Chickenifier",
+
+  "block.testmod.chicken_block": "Chicken Block",
+  "item.testmod.chicken_heart": "Chicken Heart",
+  "block.testmod.magic_block": "Magic Block"
 }

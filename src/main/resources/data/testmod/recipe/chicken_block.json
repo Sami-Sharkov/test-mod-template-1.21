@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "item": "testmod:chicken_heart"
+    },
+    "*": {
+      "item": "minecraft:cooked_chicken"
+    },
+    "^": {
+      "item": "minecraft:feather"
+    }
+  },
+  "pattern": [
+    "^^^",
+    "*#*",
+    "^^^"
+  ],
+  "result": {
+    "count": 1,
+    "id": "testmod:chicken_block"
+  }
+}

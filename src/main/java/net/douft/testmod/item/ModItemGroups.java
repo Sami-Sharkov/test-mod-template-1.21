@@ -2,6 +2,7 @@ package net.douft.testmod.item;
 
 import net.douft.testmod.TestMod;
 import net.douft.testmod.block.ModBlocks;
+import net.douft.testmod.block.custom.MagicBlock;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
 import net.minecraft.item.ItemStack;
@@ -24,6 +25,9 @@ public class ModItemGroups {
                         entries.add(ModBlocks.PINK_GARNET_DEEPSLATE_ORE);
                         entries.add(ModItems.CHISEL);
                         entries.add(ModItems.CHICKENIFIER);
+                        entries.add(ModBlocks.CHICKEN_BLOCK);
+                        entries.add(ModItems.CHICKEN_HEART);
+                        entries.add(ModBlocks.MAGIC_BLOCK);
                     })
 
 

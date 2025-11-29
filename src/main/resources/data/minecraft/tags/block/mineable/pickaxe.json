@@ -4,7 +4,9 @@
     "testmod:pink_garnet_block",
     "testmod:raw_pink_garnet_block",
     "testmod:pink_garnet_ore",
-    "testmod:pink_garnet_deepslate_ore"
+    "testmod:pink_garnet_deepslate_ore",
+    "testmod:chicken_block",
+    "testmod:magic_block"
 
   ]
 

@@ -13,6 +13,10 @@ import net.minecraft.util.Rarity;
 
 public class ModItems {
 
+
+    public static final Item CHICKEN_HEART = registerItem("chicken_heart", new Item(new Item.Settings()));
+
+
     public static final Item CHICKENIFIER = registerItem("chickenifier",
             new ChickenifierItem(new Item.Settings()
                     .maxDamage(64)
